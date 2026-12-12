@@ -1,0 +1,77 @@
+{
+  "demo": {
+    "password": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+    "full_name": "Alex Mercer",
+    "email": "alex@novabot.io",
+    "bio": "Python & AI Enthusiast",
+    "avatar_path": "",
+    "messages": [
+      {
+        "sender": "bot",
+        "text": "Chat cleared, Alex! How can I help you next?",
+        "time": "09:57 PM"
+      },
+      {
+        "sender": "user",
+        "text": "CodeAlpha info",
+        "time": "09:58 PM"
+      },
+      {
+        "sender": "bot",
+        "text": "CodeAlpha Python Internship Highlights:\n\u2022 Complete at least 2 or 3 tasks out of 4 to earn your QR-verified completion certificate.\n\u2022 Push projects to GitHub as 'CodeAlpha_ProjectName' and share a video demo on LinkedIn!",
+        "time": "09:58 PM"
+      },
+      {
+        "sender": "user",
+        "text": "Bye",
+        "time": "09:58 PM"
+      },
+      {
+        "sender": "bot",
+        "text": "Goodbye Alex! \ud83d\udc4b Your chat history is saved automatically. Have a great day!",
+        "time": "09:58 PM"
+      },
+      {
+        "sender": "user",
+        "text": "Today's date",
+        "time": "09:58 PM"
+      },
+      {
+        "sender": "bot",
+        "text": "Today is Saturday, 12 December 2026.",
+        "time": "09:58 PM"
+      },
+      {
+        "sender": "user",
+        "text": "What is the time?",
+        "time": "09:59 PM"
+      },
+      {
+        "sender": "bot",
+        "text": "The current system time is 09:59:52 PM.",
+        "time": "09:59 PM"
+      },
+      {
+        "sender": "user",
+        "text": "Tell me a joke",
+        "time": "09:59 PM"
+      },
+      {
+        "sender": "bot",
+        "text": "\ud83d\ude04 Why did the developer go broke? Because he used up all his cache!",
+        "time": "09:59 PM"
+      },
+      {
+        "sender": "user",
+        "text": "Bye",
+        "time": "10:01 PM"
+      },
+      {
+        "sender": "bot",
+        "text": "Goodbye Alex! \ud83d\udc4b Your chat history is saved automatically. Have a great day!",
+        "time": "10:01 PM"
+      }
+    ],
+    "joined": "12 Dec 2026"
+  }
+}
