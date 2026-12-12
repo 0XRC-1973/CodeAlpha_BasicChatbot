@@ -1,4 +1,4 @@
-# 🤖 NovaBot Pro — Rule-Based Conversational Assistant
+# 🤖 NovaBot — Rule-Based Conversational Assistant
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)
 ![GUI](https://img.shields.io/badge/GUI-Tkinter%20Light--Mode-indigo)
